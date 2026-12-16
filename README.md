@@ -16,6 +16,7 @@
 👨‍💻 About Me
 I am a Fullstack Developer with 6 years of experience in the software industry. I excel at working under tight deadlines and managing high-pressure situations. Additionally, I am passionate about learning and integrating new technologies.
 🔭 I'm currently working at Source Code Myanmar
+🚀 Creator of CodePaung — a desktop workspace for AI coding agents: https://codepaung.com/
 💻 I build web applications with Laravel, PHP, React, Next.js, TypeScript & MySQL
 ☁️ I deploy and maintain applications on AWS
 🌱 I'm currently learning Machine Learning & AI
@@ -24,6 +25,36 @@ I am a Fullstack Developer with 6 years of experience in the software industry. 
 📫 How to reach me: aungkhant611658@gmail.com
 ⚡ Fun fact: I turn coffee ☕ into clean, working code
 <br clear="right" />
+
+---
+
+### 🚀 Featured Project — CodePaung
+
+**[CodePaung](https://codepaung.com/)** is a desktop workspace for AI coding agents that I built for **macOS, Windows, and Linux**.
+
+> All your coding agents. One workspace.
+
+Work with your preferred AI coding agent, keep conversations organized by project, and review every change before you commit.
+
+- 🤖 Supports **Claude Code, Codex, Gemini, OpenCode, Antigravity, FreeModel**, and custom OpenAI-compatible models
+- 📁 Organize multiple agent chats by project
+- ✅ Review and approve agent commands and file changes before they run
+- 🌿 Work with Git branches and worktrees in separate workspaces
+- 🔍 Review diffs inline and run project checks (test, lint, build) before committing
+
+<p align="left">
+  <a href="https://codepaung.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Website-codepaung.com-FF2D20?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CodePaung website" />
+  </a>
+  <a href="https://github.com/codepaung/codepaung" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-codepaung%2Fcodepaung-181717?style=for-the-badge&logo=github&logoColor=white" alt="CodePaung GitHub repository" />
+  </a>
+  <a href="https://github.com/codepaung/codepaung/releases" target="_blank">
+    <img src="https://img.shields.io/badge/Download-Latest_Release-2EA44F?style=for-the-badge&logo=download&logoColor=white" alt="Download CodePaung" />
+  </a>
+</p>
+
+---
 
 ### 🛠️ Tech Stack
 
