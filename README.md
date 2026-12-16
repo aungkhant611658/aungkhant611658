@@ -57,11 +57,13 @@ VS Code
   <img src="https://streak-stats.demolab.com?user=aungkhant611658&theme=radical&hide_border=true" alt="GitHub streak stats" />
 </p>
 
-📈 Contribution Activity
-https://gitshine.com/graph?username=aungkhant611658&theme=react-dark&hide_border=true&area=true
+### 📈 Contribution Activity
 
-🏆 GitHub Trophies
-[GitHub Trophies](https://gitshine.com/trophy?username=aungkhant611658&theme=radical&no-frame=true&margin-w=4&column=7)
+![Contribution Activity](https://gitshine.com/graph?username=aungkhant611658&theme=react-dark&hide_border=true&area=true)
+
+### 🏆 GitHub Trophies
+
+![GitHub Trophies](https://gitshine.com/trophy?username=aungkhant611658&theme=radical&no-frame=true&margin-w=4&column=7)
 
 🌐 Connect With Me
 <p align="left">
