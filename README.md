@@ -1,65 +1,81 @@
+<!-- Header -->
 <h1 align="center">Hi 👋, I'm Aung Khant</h1>
-<h3 align="center">I am a Fullstack Developer with 6 years of experience in the software industry. I excel at working under tight deadlines and managing high-pressure situations. Additionally, I am passionate about learning and integrating new technologies.</h3>
-
----
-
-<img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-
-- 🔭 I’m currently working on **[Source Code Myanmar]**
-- 🌱 I’m currently learning **[Machine Learning]**
-- 📫 How to reach me **[aungkhant611658@gmail.com]**
-
----
-
-### 🛠️ Tech Stack
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3"/>
-  <img src="https://www.svgrepo.com/show/374118/tailwind.svg" height="40" alt="TailwindCss"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="PHP"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript"/>
-  <img src="https://www.svgrepo.com/show/303379/laravel-logo.svg" height="40" alt="Laravel"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git"/>
-</div>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aungkhant611658&show_icons=true&theme=radical" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aungkhant611658&layout=compact&theme=radical" height="150" />
-</div>
-
----
-
-### 🏆 GitHub Trophy
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aungkhant611658&theme=radical&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophy" />
+  <a href="https://github.com/aungkhant611658">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FE428E&center=true&vCenter=true&width=650&lines=Fullstack+Developer+%7C+6+Years+of+Experience;Laravel+%2B+React+%2B+Next.js+Developer;Building+fast%2C+secure+%26+scalable+web+apps;Always+learning+new+technologies+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aungkhant611658&label=Profile%20Views&color=fe428e&style=flat-square" alt="Profile views" />
+  <a href="https://github.com/aungkhant611658?tab=followers">
+    <img src="https://img.shields.io/github/followers/aungkhant611658?label=Followers&style=flat-square&color=fe428e&logo=github" alt="GitHub followers" />
+  </a>
 </p>
 
----
+<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+👨‍💻 About Me
+I am a Fullstack Developer with 6 years of experience in the software industry. I excel at working under tight deadlines and managing high-pressure situations. Additionally, I am passionate about learning and integrating new technologies.
+🔭 I'm currently working at Source Code Myanmar
+💻 I build web applications with Laravel, PHP, React, Next.js, TypeScript & MySQL
+☁️ I deploy and maintain applications on AWS
+🌱 I'm currently learning Machine Learning & AI
+🔐 I care about application security and keeping my tech stack up to date
+🤝 I'm open to collaborating on interesting web projects
+📫 How to reach me: aungkhant611658@gmail.com
+⚡ Fun fact: I turn coffee ☕ into clean, working code
+<br clear="right" />
 
-### 💼 GitHub Streak Stats
-
+🛠️ Tech Stack
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aungkhant611658&theme=radical" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,react,nextjs,nodejs,html,css,tailwind,mysql,aws,git,github,vscode&perline=8" alt="Tech stack" />
+</p>
+Languages
+PHP
+JavaScript
+TypeScript
+HTML5
+CSS3
+Frameworks & Libraries
+Laravel
+React
+Next.js
+Node.js
+Tailwind CSS
+Database, Cloud & Tools
+MySQL
+AWS
+Git
+GitHub
+VS Code
+
+📊 GitHub Stats
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=aungkhant611658&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=aungkhant611658&layout=compact&theme=radical&hide_border=true&langs_count=8" height="165" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=aungkhant611658&theme=radical&hide_border=true" alt="GitHub streak stats" />
 </p>
 
----
+📈 Contribution Activity
+Contribution Activity
 
-### 🌐 Connect with me
+🏆 GitHub Trophies
+GitHub Trophies
 
+🌐 Connect With Me
 <p align="left">
   <a href="https://www.linkedin.com/in/aung-khant-843b2a197/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:aungkhant611658@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
+  <a href="https://github.com/aungkhant611658" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+<p align="center">
+  <i>⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.</i>
 </p>
