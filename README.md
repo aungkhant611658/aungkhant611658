@@ -58,10 +58,10 @@ VS Code
 </p>
 
 📈 Contribution Activity
-Contribution Activity
+https://gitshine.com/graph?username=aungkhant611658&theme=react-dark&hide_border=true&area=true
 
 🏆 GitHub Trophies
-GitHub Trophies
+[GitHub Trophies](https://gitshine.com/trophy?username=aungkhant611658&theme=radical&no-frame=true&margin-w=4&column=7)
 
 🌐 Connect With Me
 <p align="left">
