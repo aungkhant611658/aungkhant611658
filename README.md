@@ -12,11 +12,11 @@
   </a>
 </p>
 
-<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-👨‍💻 About Me
+### 👨‍💻 About Me
+<img align="right" alt="Coding" width="240" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 I am a Fullstack Developer with 6 years of experience in the software industry. I excel at working under tight deadlines and managing high-pressure situations. Additionally, I am passionate about learning and integrating new technologies.
 🔭 I'm currently working at Source Code Myanmar
-🚀 Creator of CodePaung — a desktop workspace for AI coding agents: https://codepaung.com/
+🚀 Creator of CodePaung — a desktop workspace for AI coding agents: [CodePaung](https://codepaung.com/)
 💻 I build web applications with Laravel, PHP, React, Next.js, TypeScript & MySQL
 ☁️ I deploy and maintain applications on AWS
 🌱 I'm currently learning Machine Learning & AI
@@ -109,11 +109,11 @@ Work with your preferred AI coding agent, keep conversations organized by projec
 
 ### 🏆 GitHub Trophies
 
-![GitHub Trophies](https://gitshine.com/trophy?username=aungkhant611658&theme=radical&no-frame=true&margin-w=4&column=7)
+![GitHub Trophies](https://gitshine.com/trophy?username=aungkhant611658&theme=radical&no-frame=true&margin-w=4&column=4)
 
 ---
 
-🌐 Connect With Me
+### 🌐 Connect With Me
 <p align="left">
   <a href="https://www.linkedin.com/in/aung-khant-843b2a197/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
